@@ -38,6 +38,16 @@ nav a:hover{text-decoration:underline}
 .eyebrow{font-size:.875rem;text-transform:uppercase;letter-spacing:.135em;font-weight:750;color:var(--forest)}
 .hero{padding:clamp(3rem,7vw,7rem) 0 clamp(3rem,6vw,5.5rem)}
 .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(2rem,5vw,5rem)}
+.profile-photo{
+  width:clamp(7rem,12vw,9rem);
+  aspect-ratio:1;
+  object-fit:cover;
+  object-position:center 28%;
+  margin-bottom:1.25rem;
+  padding:.25rem;
+  border:1px solid var(--rule);
+  background:var(--white);
+}
 h1{font-size:clamp(5rem,10.1vw,9.4rem);line-height:.82;margin:1.55rem 0 1.75rem}
 h1 span{display:block;color:var(--forest);font-style:italic}
 .hero-copy>p:not(.eyebrow){max-width:33rem;font-size:clamp(1.03rem,1.5vw,1.23rem);line-height:1.58;color:var(--muted)}
@@ -160,7 +170,7 @@ footer{background:var(--deep);color:#d7e7da;font-size:.875rem}
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <img src="Formal photo.jpeg" alt="Jeevana" class="profile-photo">
+        <img class="profile-photo" src="Formal%20photo.jpeg" alt="Portrait of Bevara Jeevana" width="1329" height="1185">
         <p class="eyebrow">Finance &amp; accounting portfolio</p>
         <h1 id="hero-title">Bevara <span>Jeevana</span></h1>
         <p>I’m an MBA student with a background in international finance and hands-on experience in financial reporting, reconciliations, and audit support. I’m building a career in corporate finance and financial analysis.</p>
